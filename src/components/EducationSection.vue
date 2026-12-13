@@ -8,7 +8,18 @@
           <img src="/assets/img/finops.png" alt="FinOps Certified Engineer badge" class="edu-badge me-4" />
           <div>
             <h3 class="mb-0">FinOps Certified Engineer</h3>
-            <div class="subheading">The Linux Foundation Certified</div>
+            <div class="subheading">The FinOps Foundation Certified</div>
+          </div>
+        </div>
+        <div class="flex-shrink-0 mt-2 mt-md-0"><span class="text-primary">2026</span></div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+        <div class="flex-grow-1 d-flex align-items-center">
+          <img src="/assets/img/finops-ai-value.png" alt="FinOps for AI badge" class="edu-badge me-4" />
+          <div>
+            <h3 class="mb-0">FinOps for AI</h3>
+            <div class="subheading">The FinOps Foundation Certified</div>
           </div>
         </div>
         <div class="flex-shrink-0 mt-2 mt-md-0"><span class="text-primary">2026</span></div>
