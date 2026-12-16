@@ -5,6 +5,20 @@
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
         <div class="flex-grow-1">
+          <h3 class="mb-0">Chief Technology Officer</h3>
+          <div class="subheading mb-3">Millennial Help Inc.</div>
+          <ul>
+            <li>Develop an AI powered personal finance platform designed to drive financial literacy and wealth building behaviors for young adults</li>
+            <li>Own and govern technology strategy from design to launch</li>
+            <li>Turn business needs into multiyear roadmap</li>
+            <li>Advise CEO and stakeholders of technology risks and opportunities</li>
+          </ul>
+        </div>
+        <div class="flex-shrink-0"><span class="text-primary">Nov 2026 - Present</span></div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+        <div class="flex-grow-1">
           <h3 class="mb-0">Sr. Manager, IT Infrastructure</h3>
           <div class="subheading mb-3">CNG Holdings</div>
           <p>Delivering innovative financial solutions in the cloud</p>
@@ -21,7 +35,7 @@
             <li>Complete deployment of Web Application Firewall on AWS</li>
           </ul>
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">July 2025 - Present</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">July 2025 - Nov 2026</span></div>
       </div>
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
